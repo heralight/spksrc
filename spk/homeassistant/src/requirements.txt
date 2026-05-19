@@ -9,17 +9,17 @@ async_timeout==3.0.1
 attrs==18.2.0
 bcrypt==3.1.5
 certifi>=2018.11.29
-Jinja2>=2.10
+Jinja2>=3.1.6
 PyJWT==1.6.4
 cryptography==2.3.1
 ed25519
 pip>=8.0.3
 pytz>=2018.9
-pyyaml>=3.13,<4
-requests==2.21.0
+pyyaml>=6.0.3,<7
+requests==2.33.0
 chardet		# needed for requests
 urllib3		# needed for requests
-idna<2.8,>=2.5	# needed for requests, may conflict with idna-ssl>=1.0 for aiohttp
+idna>=3.15,<3.16	# needed for requests, may conflict with idna-ssl>=1.0 for aiohttp
 voluptuous==0.11.5
 pyephem>=3.7
 phue>=0.8
